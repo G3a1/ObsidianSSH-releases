@@ -49,3 +49,4 @@ jobs:
           releaseName: 'Obsidian SSH v${{ inputs.version }}'
           releaseDraft: false
           includeUpdaterJson: true
+          args: --features ops
